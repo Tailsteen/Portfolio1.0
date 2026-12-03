@@ -883,3 +883,24 @@ body.resume-layout {
 }
 
 
+.static-email-footer {
+    width: 100%;
+    margin-top: 2rem;
+    padding: 16px 24px;
+    background-color: #ffffff; 
+    border-top: 2px solid #000000;
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    box-sizing: border-box;
+}
+
+.static-email-footer .email-link {
+    color: #000000;
+    text-decoration: underline;
+    margin-left: 6px;
+}
+
+.static-email-footer .email-link:hover {
+    opacity: 0.7;
+}
